@@ -1,0 +1,27 @@
+[project]
+name = "mc886-supervised-project"
+version = "0.1.0"
+description = "Projeto Final de Aprendizado de Máquina Supervisionado — previsão de cancelamento de reservas hoteleiras (Hotel Booking Demand)"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "kagglehub>=0.3.0",
+    "lightgbm>=4.3.0",
+    "matplotlib>=3.8.0",
+    "numpy>=1.26.0",
+    "pandas>=2.2.0",
+    "scikit-learn>=1.5.0",
+    "scipy>=1.12.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=6.29.0",
+    "jupyterlab>=4.1.0",
+]
+report = [
+    "markdown>=3.6",
+]
+
+[tool.uv]
+default-groups = []
